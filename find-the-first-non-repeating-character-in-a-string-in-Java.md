@@ -77,7 +77,7 @@ The function is called with the string "aabbccddeeffgghhiijjkkllmmnnooppqqrrsst
 geeksforgeeks answer
 
 
-
+<pre>
 class GFG {
  
   // Function which repeats
@@ -100,7 +100,7 @@ class GFG {
   }
 }
 
-
+</pre>
 
 
 This code defines a class GFG with a single method, FirstNonRepeat(). The FirstNonRepeat() method takes a string as an argument and prints the first non-repeating character in the string. It does this by iterating over the string and checking if the character at each index occurs only once in the string. It does this by calling the indexOf() method on the string and passing it the character at the current index and the index of the character itself plus 1 as arguments. If the indexOf() method returns -1, it means that the character does not occur again in the string, so the function prints the character and breaks out of the loop. If the function reaches the end of the loop without finding a non-repeating character, it returns without printing anything.
